@@ -1,0 +1,56 @@
+.BoxContainer1 {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+       border: 3px solid #06165e;
+       margin-top: 50px;
+  margin-bottom: 80px;
+}
+.BoxContainer2 {
+    height: 80px;
+    display: flex;
+    align-items: center;
+       margin: 10px;
+}
+
+.BoxContainer3 {
+    height: 80px;
+    display: flex;
+    align-items: center;
+       margin: 10px;
+}
+
+
+#Container{
+     border: 3px solid #06165e;
+}
+
+.Box1 {
+  width: 70%;
+    height: 50px;
+    border: 1px solid #1ebff5;
+    margin: 2px;;
+
+}
+
+.Box2{
+        width: 70%;
+    height: 50px;
+    border: 1px solid #1ebff5;
+    margin: 2px;
+}
+
+.Box3{
+       width: 70%;
+    height: 50px;
+    border: 1px solid #bb9517;
+    margin: 2px;
+}
+
+.Box4{
+           width: 100%;
+    height: 50px;
+    border: 1px solid #3b17bb;
+    margin: 2px;
+}
